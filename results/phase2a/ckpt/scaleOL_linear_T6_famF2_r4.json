@@ -1,0 +1,18 @@
+{
+ "section": "scale_ol",
+ "engine": "linear",
+ "case": {
+  "fam": "F2",
+  "r": 4,
+  "T": 6
+ },
+ "name": "F2_r4_T6_acc80_v0",
+ "value": 0.6818143831168413,
+ "bound": 0.8600879114875046,
+ "gap": 0.2614692983678418,
+ "time": 180.06927919387817,
+ "nvars": 1336,
+ "nrows": 2942,
+ "solver": "gurobi",
+ "fw_ub": null
+}

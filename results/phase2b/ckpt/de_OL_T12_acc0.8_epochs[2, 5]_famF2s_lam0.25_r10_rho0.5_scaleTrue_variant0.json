@@ -1,0 +1,25 @@
+{
+ "section": "de",
+ "case": {
+  "fam": "F2s",
+  "r": 10,
+  "T": 12,
+  "acc": 0.8,
+  "rho": 0.5,
+  "lam": 0.25,
+  "variant": 0,
+  "epochs": [
+   2,
+   5
+  ],
+  "scale": true
+ },
+ "name": "F2s_r10_T12_acc80_rho0.5_lam0.25_v0",
+ "method": "OL",
+ "value": 0.4180772746235828,
+ "time": 105.63385033607483,
+ "solves": 1,
+ "max_gap": 9.901236745898377e-05,
+ "max_iters": 8177,
+ "bound": 0.4181186694443241
+}

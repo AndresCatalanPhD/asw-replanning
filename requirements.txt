@@ -1,0 +1,10 @@
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
+pandas>=2.0
+nbformat>=5.7
+# optional: Gurobi for the integer programs (HiGHS through scipy is used otherwise)
+# gurobipy>=11
+# optional: cvxpy with Clarabel, only for checks/divisible/check_la_ties.py
+# cvxpy>=1.4
+# clarabel>=0.7

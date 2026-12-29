@@ -1,0 +1,36 @@
+{
+ "case": {
+  "fam": "F1",
+  "r": 6,
+  "T": 8,
+  "J": 2,
+  "kappa": 2,
+  "epochs": [
+   2,
+   4
+  ],
+  "acc": 0.65,
+  "label": "A4",
+  "seed": 0
+ },
+ "name": "F1_r6_T8_J2_k2_A4_s0",
+ "method": "RLA",
+ "value": 0.29043231680413784,
+ "time": 74.12272071838379,
+ "decon": true,
+ "de_LA": 0.32220428185593053,
+ "int_LA_round": 0.29043231680413784,
+ "round_LA": {
+  "candidates": 97,
+  "feasible": 97,
+  "best_from": "perturbed0.02+search",
+  "before_search": 0.27015045886254674
+ },
+ "solves": 7,
+ "solve_time": 74.12269330024719,
+ "schedule": [
+  0,
+  2,
+  4
+ ]
+}

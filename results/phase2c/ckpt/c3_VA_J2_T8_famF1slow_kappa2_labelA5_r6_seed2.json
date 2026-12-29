@@ -1,0 +1,20 @@
+{
+ "case": {
+  "fam": "F1slow",
+  "r": 6,
+  "T": 8,
+  "J": 2,
+  "kappa": 2,
+  "label": "A5",
+  "seed": 2
+ },
+ "name": "F1slow_r6_T8_J2_k2_A5_s2",
+ "method": "VA",
+ "value": 0.30469718590525297,
+ "time": 60.784562826156616,
+ "solves": 1,
+ "max_gap": 9.999874746566028e-05,
+ "max_iters": 5693,
+ "bound": 0.3047276552421998,
+ "leaves": 4
+}

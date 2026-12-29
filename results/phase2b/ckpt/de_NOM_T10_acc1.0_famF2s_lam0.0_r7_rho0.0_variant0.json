@@ -1,0 +1,19 @@
+{
+ "section": "de",
+ "case": {
+  "fam": "F2s",
+  "r": 7,
+  "T": 10,
+  "acc": 1.0,
+  "rho": 0.0,
+  "lam": 0.0,
+  "variant": 0
+ },
+ "name": "F2s_r7_T10_acc100_rho0.0_lam0.0_v0",
+ "method": "NOM",
+ "value": 0.5551647622101687,
+ "time": 52.54372429847717,
+ "solves": 1,
+ "max_gap": 9.812128526328552e-05,
+ "max_iters": 8830
+}

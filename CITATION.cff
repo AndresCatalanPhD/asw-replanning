@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "Work that uses this code or these data should cite the paper and the archived version of this repository."
+title: "When does replanning pay? Code and data"
+abstract: >-
+  Engine, notebooks, run records and analysis scripts of the computational study of the
+  paper "When does replanning pay? Environmental information and the value of adaptivity
+  in moving-target search", with exact-arithmetic checks of its examples and propositions.
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/AndresCatalanPhD/asw-replanning"
+keywords:
+  - search theory
+  - moving-target search
+  - antisubmarine warfare
+  - value of information
+  - adaptive policies
+  - information relaxation
+  - Frank-Wolfe
+authors:
+  - family-names: "Catalán"
+    given-names: "Andrés H."
+    orcid: "https://orcid.org/0009-0008-5970-771X"
+    affiliation: "Universidad Andres Bello; Directorate of Programs, Research and Development, Chilean Navy; Naval Polytechnic Academy, Chilean Navy"
+  - family-names: "Canut-de-Bon"
+    given-names: "Darío A."
+    orcid: "https://orcid.org/0000-0001-7037-2721"
+    affiliation: "Universidad Andres Bello; Directorate of Programs, Research and Development, Chilean Navy"
+  - family-names: "Piñeiro"
+    given-names: "María J."
+    orcid: "https://orcid.org/0000-0001-8244-6660"
+    affiliation: "Center for Naval and Maritime Studies (CENAM), Chilean Navy"
+  - family-names: "Rivera"
+    given-names: "José Miguel"
+    orcid: "https://orcid.org/0009-0008-3826-8033"
+    affiliation: "Center for Naval and Maritime Studies (CENAM), Chilean Navy"
+preferred-citation:
+  type: unpublished
+  title: "When does replanning pay? Environmental information and the value of adaptivity in moving-target search"
+  authors:
+    - family-names: "Catalán"
+      given-names: "Andrés H."
+      orcid: "https://orcid.org/0009-0008-5970-771X"
+    - family-names: "Canut-de-Bon"
+      given-names: "Darío A."
+      orcid: "https://orcid.org/0000-0001-7037-2721"
+    - family-names: "Piñeiro"
+      given-names: "María J."
+      orcid: "https://orcid.org/0000-0001-8244-6660"
+    - family-names: "Rivera"
+      given-names: "José Miguel"
+      orcid: "https://orcid.org/0009-0008-3826-8033"
+  year: 2026

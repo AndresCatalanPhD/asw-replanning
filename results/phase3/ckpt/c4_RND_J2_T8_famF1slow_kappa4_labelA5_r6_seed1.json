@@ -1,0 +1,60 @@
+{
+ "case": {
+  "fam": "F1slow",
+  "r": 6,
+  "T": 8,
+  "J": 2,
+  "kappa": 4,
+  "label": "A5",
+  "seed": 1
+ },
+ "name": "F1slow_r6_T8_J2_k4_A5_s1",
+ "method": "RND",
+ "value": 0.23077867257201667,
+ "time": 84.6503267288208,
+ "decon": false,
+ "de_OL": 0.24820982405473624,
+ "de_OL_bound": 0.24823408635327338,
+ "de_OL_iters": 3011,
+ "int_OL_round": 0.22510104895784067,
+ "round_OL": {
+  "candidates": 100,
+  "feasible": 100,
+  "best_from": "perturbed0.1+search",
+  "before_search": 0.21683905365269407
+ },
+ "de_VA": 0.2716917133250982,
+ "de_VA_bound": 0.2717188794773313,
+ "de_VA_iters": 5616,
+ "int_VA_round": 0.23077867257201667,
+ "round_VA": {
+  "candidates": 103,
+  "feasible": 103,
+  "best_from": "fixed plan+search",
+  "before_search": 0.22510104895784067
+ },
+ "leaves": 4,
+ "int_OL_route": [
+  [
+   7,
+   14,
+   21,
+   22,
+   16,
+   17,
+   11,
+   11
+  ],
+  [
+   7,
+   8,
+   15,
+   20,
+   15,
+   9,
+   4,
+   4
+  ]
+ ],
+ "solve_time": 84.65027475357056
+}

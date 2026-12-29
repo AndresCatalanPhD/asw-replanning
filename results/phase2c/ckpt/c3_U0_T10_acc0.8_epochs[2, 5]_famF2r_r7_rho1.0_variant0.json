@@ -1,0 +1,22 @@
+{
+ "case": {
+  "fam": "F2r",
+  "r": 7,
+  "T": 10,
+  "acc": 0.8,
+  "rho": 1.0,
+  "variant": 0,
+  "epochs": [
+   2,
+   5
+  ]
+ },
+ "name": "F2r_r7_T10_acc80_rho1.0_v0",
+ "method": "U0",
+ "value": 0.5408034367268041,
+ "time": 477.80925488471985,
+ "solves": 6,
+ "max_gap": 9.999793362266923e-05,
+ "max_iters": 7623,
+ "groups": 6
+}

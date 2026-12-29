@@ -1,0 +1,24 @@
+{
+ "section": "de",
+ "case": {
+  "fam": "F1",
+  "r": 6,
+  "T": 8,
+  "J": 2,
+  "kappa": 8,
+  "epochs": [
+   2,
+   4
+  ],
+  "acc": 0.65,
+  "label": "A4",
+  "seed": 1
+ },
+ "name": "F1_r6_T8_J2_k8_A4_s1",
+ "method": "NOMRS",
+ "value": 0.25301798738955833,
+ "time": 17.568983554840088,
+ "solves": 7,
+ "max_gap": 0.00019997871759604578,
+ "max_iters": 1251
+}

@@ -1,0 +1,28 @@
+{
+ "section": "de",
+ "case": {
+  "fam": "F1",
+  "r": 6,
+  "T": 8,
+  "J": 2,
+  "kappa": 2,
+  "epochs": [
+   2,
+   4
+  ],
+  "acc": 0.65,
+  "label": "A4",
+  "seed": 1
+ },
+ "name": "F1_r6_T8_J2_k2_A4_s1",
+ "method": "VS4",
+ "value": 0.3242710881921407,
+ "time": 42.60712027549744,
+ "solves": 1,
+ "max_gap": 9.843826223486632e-05,
+ "max_iters": 3694,
+ "bound": 0.3243030088745553,
+ "schedule": [
+  4
+ ]
+}

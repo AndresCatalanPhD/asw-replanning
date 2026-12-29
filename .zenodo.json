@@ -1,0 +1,38 @@
+{
+  "title": "When does replanning pay? Code and data",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "Engine, notebooks, run records and analysis scripts of the computational study of the paper \"When does replanning pay? Environmental information and the value of adaptivity in moving-target search\", with exact-arithmetic checks of its examples and propositions. The code is released under the MIT License; the run records, tables and figures under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Catalán, Andrés H.",
+      "affiliation": "Universidad Andres Bello; Directorate of Programs, Research and Development, Chilean Navy; Naval Polytechnic Academy, Chilean Navy",
+      "orcid": "0009-0008-5970-771X"
+    },
+    {
+      "name": "Canut-de-Bon, Darío A.",
+      "affiliation": "Universidad Andres Bello; Directorate of Programs, Research and Development, Chilean Navy",
+      "orcid": "0000-0001-7037-2721"
+    },
+    {
+      "name": "Piñeiro, María J.",
+      "affiliation": "Center for Naval and Maritime Studies (CENAM), Chilean Navy",
+      "orcid": "0000-0001-8244-6660"
+    },
+    {
+      "name": "Rivera, José Miguel",
+      "affiliation": "Center for Naval and Maritime Studies (CENAM), Chilean Navy",
+      "orcid": "0009-0008-3826-8033"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "search theory",
+    "moving-target search",
+    "antisubmarine warfare",
+    "value of information",
+    "adaptive policies",
+    "information relaxation",
+    "Frank-Wolfe"
+  ]
+}

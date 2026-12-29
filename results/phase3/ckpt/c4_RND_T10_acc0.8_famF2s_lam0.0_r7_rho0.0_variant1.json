@@ -1,0 +1,76 @@
+{
+ "case": {
+  "fam": "F2s",
+  "r": 7,
+  "T": 10,
+  "acc": 0.8,
+  "rho": 0.0,
+  "lam": 0.0,
+  "variant": 1
+ },
+ "name": "F2s_r7_T10_acc80_rho0.0_lam0.0_v1",
+ "method": "RND",
+ "value": 0.4862267240064242,
+ "time": 301.2860949039459,
+ "decon": true,
+ "de_OL": 0.5433184845329554,
+ "de_OL_bound": 0.5433728143952122,
+ "de_OL_iters": 3925,
+ "int_OL_round": 0.4856572145144157,
+ "round_OL": {
+  "candidates": 107,
+  "feasible": 107,
+  "best_from": "perturbed0.1+search",
+  "before_search": 0.45166334741320824
+ },
+ "de_VA": 0.5442747711366893,
+ "de_VA_bound": 0.5443291475863715,
+ "de_VA_iters": 5891,
+ "int_VA_round": 0.4862267240064242,
+ "round_VA": {
+  "candidates": 107,
+  "feasible": 107,
+  "best_from": "fixed plan+search",
+  "before_search": 0.4856572145144158
+ },
+ "leaves": 9,
+ "int_OL_route": [
+  [
+   38,
+   30,
+   24,
+   32,
+   24,
+   16,
+   10,
+   11,
+   18,
+   25
+  ],
+  [
+   24,
+   16,
+   18,
+   11,
+   25,
+   19,
+   27,
+   12,
+   20,
+   41
+  ],
+  [
+   17,
+   23,
+   17,
+   10,
+   17,
+   33,
+   20,
+   13,
+   19,
+   34
+  ]
+ ],
+ "solve_time": 301.2860267162323
+}

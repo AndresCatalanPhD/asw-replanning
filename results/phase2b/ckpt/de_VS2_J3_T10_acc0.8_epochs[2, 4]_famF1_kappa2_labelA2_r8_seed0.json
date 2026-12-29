@@ -1,0 +1,28 @@
+{
+ "section": "de",
+ "case": {
+  "fam": "F1",
+  "r": 8,
+  "T": 10,
+  "J": 3,
+  "kappa": 2,
+  "epochs": [
+   2,
+   4
+  ],
+  "acc": 0.8,
+  "label": "A2",
+  "seed": 0
+ },
+ "name": "F1_r8_T10_J3_k2_A2_s0",
+ "method": "VS2",
+ "value": 0.3388323731367284,
+ "time": 60.1016628742218,
+ "solves": 1,
+ "max_gap": 9.999016223437248e-05,
+ "max_iters": 5385,
+ "bound": 0.3388662530406886,
+ "schedule": [
+  2
+ ]
+}

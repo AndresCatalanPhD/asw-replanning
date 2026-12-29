@@ -1,0 +1,64 @@
+{
+ "case": {
+  "fam": "F1",
+  "r": 6,
+  "T": 8,
+  "J": 2,
+  "kappa": 4,
+  "epochs": [
+   5
+  ],
+  "acc": 0.8,
+  "label": "A3",
+  "seed": 0
+ },
+ "name": "F1_r6_T8_J2_k4_A3_s0",
+ "method": "RND",
+ "value": 0.2471841237658623,
+ "time": 70.31948614120483,
+ "decon": true,
+ "de_OL": 0.2702058716698874,
+ "de_OL_bound": 0.2702328599966396,
+ "de_OL_iters": 4093,
+ "int_OL_round": 0.24389517015398354,
+ "round_OL": {
+  "candidates": 103,
+  "feasible": 103,
+  "best_from": "perturbed0.1+search",
+  "before_search": 0.2315677438565531
+ },
+ "de_VA": 0.27840945700329267,
+ "de_VA_bound": 0.27843729577387233,
+ "de_VA_iters": 4276,
+ "int_VA_round": 0.2471841237658623,
+ "round_VA": {
+  "candidates": 104,
+  "feasible": 104,
+  "best_from": "fixed plan+search",
+  "before_search": 0.24389517015398354
+ },
+ "leaves": 2,
+ "int_OL_route": [
+  [
+   26,
+   21,
+   15,
+   9,
+   8,
+   13,
+   6,
+   6
+  ],
+  [
+   20,
+   27,
+   14,
+   20,
+   19,
+   14,
+   1,
+   1
+  ]
+ ],
+ "solve_time": 70.3194420337677
+}

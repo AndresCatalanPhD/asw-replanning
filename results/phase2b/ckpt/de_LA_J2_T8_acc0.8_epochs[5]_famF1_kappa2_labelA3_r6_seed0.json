@@ -1,0 +1,23 @@
+{
+ "section": "de",
+ "case": {
+  "fam": "F1",
+  "r": 6,
+  "T": 8,
+  "J": 2,
+  "kappa": 2,
+  "epochs": [
+   5
+  ],
+  "acc": 0.8,
+  "label": "A3",
+  "seed": 0
+ },
+ "name": "F1_r6_T8_J2_k2_A3_s0",
+ "method": "LA",
+ "value": 0.32234743541033634,
+ "time": 28.384219884872437,
+ "solves": 3,
+ "max_gap": 0.00019999909536058905,
+ "max_iters": 2143
+}

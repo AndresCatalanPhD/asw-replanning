@@ -1,0 +1,19 @@
+{
+ "section": "scale_ol",
+ "engine": "linear",
+ "case": {
+  "fam": "F1",
+  "r": 5,
+  "T": 7,
+  "J": 2
+ },
+ "name": "F1_r5_T7_J2_k4_A2_s0",
+ "value": 0.2899916454317404,
+ "bound": 0.31679141102250524,
+ "gap": 0.09241564718481902,
+ "time": 180.07485437393188,
+ "nvars": 1209,
+ "nrows": 2522,
+ "solver": "gurobi",
+ "fw_ub": null
+}

@@ -1,0 +1,28 @@
+{
+ "case": {
+  "fam": "F1p",
+  "r": 3,
+  "T": 4,
+  "J": 2,
+  "kappa": 4,
+  "seed": 5,
+  "decon": false,
+  "sig_t": 2
+ },
+ "name": "F1p_r3_T4_J2_k4_s5_nd",
+ "method": "INT",
+ "value": 0.43187462141035027,
+ "time": 126.44515490531921,
+ "solves": 0,
+ "max_gap": 0.0,
+ "max_iters": 0,
+ "bound": 0.43187462141035016,
+ "int_VA_gap": 2.5707067968003297e-16,
+ "t_VA": 85.70911598205566,
+ "int_OL": 0.42952929499249926,
+ "int_OL_bound": 0.42952929499249937,
+ "int_OL_gap": 0.0,
+ "t_OL": 40.73071026802063,
+ "decon": false,
+ "solver": "gurobi-oa"
+}

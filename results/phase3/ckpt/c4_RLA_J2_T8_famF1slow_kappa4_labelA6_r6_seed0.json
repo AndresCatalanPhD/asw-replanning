@@ -1,0 +1,32 @@
+{
+ "case": {
+  "fam": "F1slow",
+  "r": 6,
+  "T": 8,
+  "J": 2,
+  "kappa": 4,
+  "label": "A6",
+  "seed": 0
+ },
+ "name": "F1slow_r6_T8_J2_k4_A6_s0",
+ "method": "RLA",
+ "value": 0.24969456796427902,
+ "time": 164.7277090549469,
+ "decon": false,
+ "de_LA": 0.27802580062127114,
+ "int_LA_round": 0.24969456796427902,
+ "round_LA": {
+  "candidates": 97,
+  "feasible": 97,
+  "best_from": "perturbed0.3+search",
+  "before_search": 0.22858512737819514
+ },
+ "solves": 15,
+ "solve_time": 164.72768259048462,
+ "schedule": [
+  0,
+  1,
+  3,
+  5
+ ]
+}
